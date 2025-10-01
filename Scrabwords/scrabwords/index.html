@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Scrabwords</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <svg id="scrab-svg" width="100%" height="600" viewBox="0 0 1000 600" style="background: lightgray;"></svg>
+
+    <div class="controls">
+      <textarea id="textInput" placeholder="Enter your sentence here..."></textarea>
+      <select id="fontSelector">
+        <option value="sans-serif">Default Sans-Serif</option>
+        <option value="FT88-Italic">FT88 Italic</option>
+        <option value="Letters-Lavish">Letters Lavish</option>
+        <option value="Louise-Regular">Louise Regular</option>
+        <option value="Mess">Mess</option>
+        <option value="PicNic-Regular">PicNic Regular</option>
+        <option value="Velvelyne-Light">Velvelyne Light</option>
+      </select>
+      <label>
+        <input type="checkbox" id="scrambleFonts"> Scramble Fonts
+      </label>
+      <button id="start">Start Text</button>
+      <button id="reorganize">Reorganize</button>
+      <button id="export">Export SVG</button>
+      <div class="slider-container">
+        <label for="gridSize">Grid Size:</label>
+        <input type="range" id="gridSize" min="15" max="60" value="40">
+        <span id="gridSizeValue">40</span>
+      </div>
+    </div>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/opentype.js@1.3.4/dist/opentype.min.js"></script>
+  <script src="script.js"></script>
+  <script>
+    // Grid size slider functionality
+    const gridSizeSlider = document.getElementById('gridSize');
+    const gridSizeValue = document.getElementById('gridSizeValue');
+    
+    gridSizeSlider.addEventListener('input', function() {
+      gridSizeValue.textContent = this.value;
+    });
+  </script>
+</body>
+</html>
