@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+     xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.0.dtd"
+     width="600" height="1000" viewBox="0 0 600 1000"
+     id="glyph-template">
+
+  <!--
+    ═══════════════════════════════════════════════════════════════
+    FONT GLYPH TEMPLATE
+    ═══════════════════════════════════════════════════════════════
+
+    METRICS (1000 UPM)
+      Ascender    800  →  SVG y =    0
+      Cap height  700  →  SVG y =  100
+      x-height    500  →  SVG y =  300
+      Baseline      0  →  SVG y =  800   ← most important
+      Descender  -200  →  SVG y = 1000
+
+    SIDE BEARINGS
+      Left bearing guide  →  x = 60
+      Right bearing guide →  x = 540
+      (adjust SVG width attribute to set advance width per glyph)
+
+    WORKFLOW
+      1. Draw letter skeleton as STROKED paths (no fill) in the Glyph layer
+      2. Use round caps + round joins for cleanest expansion
+      3. Keep the skeleton for your source file
+      4. To export: duplicate artboard, expand/outline strokes, delete Guides layer, export SVG
+      5. Set the SVG width = intended advance width before export
+
+    NAMING (save as):
+      Uppercase   →  A.svg … Z.svg
+      Lowercase   →  a.svg … z.svg
+      Digits      →  zero.svg … nine.svg
+      Space       →  space.svg  (blank, just set correct width)
+      Symbols     →  see glyph-list.txt
+
+    LAYERS
+      [Guides]  — lock this, do not draw here
+      [Glyph]   — draw outlines here only
+    ═══════════════════════════════════════════════════════════════
+  -->
+
+  <!-- ── GUIDES LAYER (lock this layer) ─────────────────────────── -->
+  <g id="guides"
+     inkscape:label="Guides"
+     inkscape:groupmode="layer"
+     inkscape:locked="true">
+
+    <!-- Em square background -->
+    <rect x="0" y="0" width="600" height="1000" fill="#f5f5f5"/>
+
+    <!-- Overshoots: subtle shaded zones above cap height and below baseline -->
+    <rect x="0" y="0"   width="600" height="100"  fill="#eef3fb" opacity="0.7"/>
+    <rect x="0" y="800" width="600" height="200"  fill="#eef3fb" opacity="0.7"/>
+
+    <!-- Drawing zone (cap height → baseline) -->
+    <rect x="0" y="100" width="600" height="700" fill="#ffffff" opacity="0.6"/>
+
+    <!-- ── Horizontal metric lines ── -->
+
+    <!-- Ascender  y=0 -->
+    <line x1="0" y1="0" x2="600" y2="0"
+          stroke="#aac4e8" stroke-width="1" stroke-dasharray="6,4"/>
+    <text x="4" y="13" font-size="10" fill="#aac4e8" font-family="monospace"
+          letter-spacing="0.5">ascender  800</text>
+
+    <!-- Cap height  y=100 -->
+    <line x1="0" y1="100" x2="600" y2="100"
+          stroke="#3a7bd5" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="4" y="113" font-size="10" fill="#3a7bd5" font-family="monospace"
+          letter-spacing="0.5">cap height  700</text>
+
+    <!-- x-height  y=300 -->
+    <line x1="0" y1="300" x2="600" y2="300"
+          stroke="#27ae60" stroke-width="1.5" stroke-dasharray="6,4"/>
+    <text x="4" y="313" font-size="10" fill="#27ae60" font-family="monospace"
+          letter-spacing="0.5">x-height  500</text>
+
+    <!-- Baseline  y=800  (bold, most critical) -->
+    <line x1="0" y1="800" x2="600" y2="800"
+          stroke="#e74c3c" stroke-width="2"/>
+    <text x="4" y="792" font-size="10" fill="#e74c3c" font-family="monospace"
+          letter-spacing="0.5">baseline  0</text>
+
+    <!-- Descender  y=1000 -->
+    <line x1="0" y1="999" x2="600" y2="999"
+          stroke="#aac4e8" stroke-width="1" stroke-dasharray="6,4"/>
+    <text x="4" y="993" font-size="10" fill="#aac4e8" font-family="monospace"
+          letter-spacing="0.5">descender  -200</text>
+
+    <!-- ── Vertical bearing guides ── -->
+
+    <!-- Left bearing  x=60 -->
+    <line x1="60" y1="0" x2="60" y2="1000"
+          stroke="#f39c12" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="62" y="78" font-size="9" fill="#f39c12" font-family="monospace"
+          transform="rotate(-90,62,78)">left bearing</text>
+
+    <!-- Right bearing  x=540 -->
+    <line x1="540" y1="0" x2="540" y2="1000"
+          stroke="#f39c12" stroke-width="1" stroke-dasharray="4,4"/>
+    <text x="542" y="160" font-size="9" fill="#f39c12" font-family="monospace"
+          transform="rotate(-90,542,160)">right bearing (adjust SVG width)</text>
+
+    <!-- Centre line (optical reference, not structural) -->
+    <line x1="300" y1="0" x2="300" y2="1000"
+          stroke="#cccccc" stroke-width="0.75" stroke-dasharray="2,6"/>
+
+    <!-- Corner markers at baseline/bearings -->
+    <circle cx="60"  cy="800" r="3" fill="#e74c3c" opacity="0.6"/>
+    <circle cx="540" cy="800" r="3" fill="#e74c3c" opacity="0.6"/>
+
+  </g>
+
+  <!-- ── GLYPH LAYER (draw here) ────────────────────────────────── -->
+  <g id="glyph"
+     inkscape:label="Glyph"
+     inkscape:groupmode="layer">
+
+    <!--
+      Draw your stroked skeleton paths here.
+      Recommended settings:
+        Fill:         none
+        Stroke:       #000000  (or any dark colour)
+        Stroke width: varies per weight master (e.g. 60 = Light, 100 = Bold)
+        Stroke caps:  round
+        Stroke joins: round
+
+      When ready to export:
+        1. Outline/expand strokes
+        2. Unite overlapping shapes if needed (for junctions)
+        3. Delete the Guides layer
+        4. Adjust SVG width to match advance width
+        5. Save as the appropriate filename (e.g. A.svg)
+    -->
+
+  </g>
+
+</svg>

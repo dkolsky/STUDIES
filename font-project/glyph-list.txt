@@ -1,0 +1,68 @@
+GLYPH NAME LIST
+===============
+Save each SVG with the filename shown. One SVG per glyph.
+Place in:  masters/light/   and   masters/bold/
+
+UPPERCASE (26)
+--------------
+A.svg   B.svg   C.svg   D.svg   E.svg   F.svg   G.svg
+H.svg   I.svg   J.svg   K.svg   L.svg   M.svg   N.svg
+O.svg   P.svg   Q.svg   R.svg   S.svg   T.svg   U.svg
+V.svg   W.svg   X.svg   Y.svg   Z.svg
+
+LOWERCASE (26)
+--------------
+a.svg   b.svg   c.svg   d.svg   e.svg   f.svg   g.svg
+h.svg   i.svg   j.svg   k.svg   l.svg   m.svg   n.svg
+o.svg   p.svg   q.svg   r.svg   s.svg   t.svg   u.svg
+v.svg   w.svg   x.svg   y.svg   z.svg
+
+DIGITS (10)
+-----------
+zero.svg   one.svg   two.svg    three.svg  four.svg
+five.svg   six.svg   seven.svg  eight.svg  nine.svg
+
+PUNCTUATION & SYMBOLS (30)
+--------------------------
+space.svg         ← blank SVG, width = your space width (e.g. 250)
+period.svg        .
+comma.svg         ,
+colon.svg         :
+semicolon.svg     ;
+exclam.svg        !
+question.svg      ?
+hyphen.svg        -
+endash.svg        –
+emdash.svg        —
+underscore.svg    _
+slash.svg         /
+backslash.svg     \
+parenleft.svg     (
+parenright.svg    )
+bracketleft.svg   [
+bracketright.svg  ]
+braceleft.svg     {
+braceright.svg    }
+quotesingle.svg   '
+quotedbl.svg      "
+guillemotleft.svg  «   (optional)
+guillemotright.svg »   (optional)
+ampersand.svg     &
+at.svg            @
+numbersign.svg    #
+percent.svg       %
+asterisk.svg      *
+plus.svg          +
+equal.svg         =
+less.svg          <
+greater.svg       >
+bar.svg           |
+
+TOTAL: ~92 glyphs (adjust symbols to taste)
+
+NOTES
+-----
+- space.svg: just an empty SVG with width set to your desired space width
+- For i and j: dots should be separate paths in the same SVG (they outline fine)
+- Descenders: g j p q y — paths may extend below SVG y=800 (baseline)
+- Ascenders:  b d f h i j k l t — paths may reach up to SVG y=100 (cap height)
