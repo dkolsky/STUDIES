@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="920" height="1220" viewBox="0 0 920 1220"
+     font-family="monospace">
+
+  <rect width="920" height="1220" fill="white"/>
+
+  <!-- ── ZONE FILLS ── -->
+  <!-- ascender zone -->
+  <rect x="240" y="80"   width="440" height="100" fill="#ddeeff" opacity="0.45"/>
+  <!-- cap zone -->
+  <rect x="240" y="180"  width="440" height="200" fill="#f0f4ff" opacity="0.35"/>
+  <!-- lowercase body zone (x-height → baseline) -->
+  <rect x="240" y="380"  width="440" height="500" fill="#edfaed" opacity="0.55"/>
+  <!-- descender zone -->
+  <rect x="240" y="880"  width="440" height="200" fill="#ddeeff" opacity="0.45"/>
+  <!-- em square border -->
+  <rect x="240" y="80"   width="440" height="1000" fill="none" stroke="#bbb" stroke-width="1.5"/>
+
+  <!-- side bearing shading -->
+  <rect x="240" y="80"   width="55"  height="1000" fill="#fef6e4" opacity="0.7"/>
+  <rect x="625" y="80"   width="55"  height="1000" fill="#fef6e4" opacity="0.7"/>
+
+  <!-- ── METRIC LINES ── -->
+  <!-- ascender y=80 -->
+  <line x1="240" y1="80"   x2="680" y2="80"   stroke="#aac4e8" stroke-width="1.5" stroke-dasharray="8,5"/>
+  <!-- cap height y=180 -->
+  <line x1="240" y1="180"  x2="680" y2="180"  stroke="#3a7bd5" stroke-width="1.5" stroke-dasharray="8,5"/>
+  <!-- x-height y=380 -->
+  <line x1="240" y1="380"  x2="680" y2="380"  stroke="#27ae60" stroke-width="1.5" stroke-dasharray="8,5"/>
+  <!-- baseline y=880  (the anchor for everything) -->
+  <line x1="220" y1="880"  x2="700" y2="880"  stroke="#e74c3c" stroke-width="3"/>
+  <!-- descender y=1080 -->
+  <line x1="240" y1="1080" x2="680" y2="1080" stroke="#aac4e8" stroke-width="1.5" stroke-dasharray="8,5"/>
+
+  <!-- ── SIDE BEARING LINES ── -->
+  <line x1="295" y1="80"  x2="295" y2="1080" stroke="#e8a020" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <line x1="625" y1="80"  x2="625" y2="1080" stroke="#e8a020" stroke-width="1.5" stroke-dasharray="5,4"/>
+
+  <!-- ── THEIR 'a' — paths scaled + translated to sit on baseline, top at x-height ──
+       Source viewBox: 0 0 13 14
+       Scale: sx=23.1  sy=41.7
+       Translate: tx=285  ty=355
+       Stem tip (12.138, 0.600) → (565, 380)  = x-height ✓
+       Stem base (8.168, 12.610) → (474, 881)  ≈ baseline ✓
+  -->
+  <g transform="translate(285,355) scale(23.1,41.7)">
+    <!-- stem -->
+    <path d="M12.138 0.600163L8.16797 12.6102"
+          fill="none" stroke="#1a1a1a" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <!-- bowl -->
+    <path d="M11.308 3.11016C11.308 3.11016 8.43797 11.9802 3.33797 11.9802C0.727971 11.9802 0.20797 9.77016 0.84797 6.96016C1.55797 3.86016 4.01797 1.23016 7.20797 1.23016C8.90797 1.23016 10.368 1.96016 11.308 3.11016Z"
+          fill="none" stroke="#1a1a1a" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- ── LEFT LABELS (metric names + font unit values) ── -->
+  <text x="232" y="76"   text-anchor="end" font-size="18" fill="#aac4e8">ascender</text>
+  <text x="232" y="93"   text-anchor="end" font-size="13" fill="#aac4e8">800 u</text>
+
+  <text x="232" y="176"  text-anchor="end" font-size="18" fill="#3a7bd5">cap height</text>
+  <text x="232" y="193"  text-anchor="end" font-size="13" fill="#3a7bd5">700 u</text>
+
+  <text x="232" y="376"  text-anchor="end" font-size="18" fill="#27ae60">x-height</text>
+  <text x="232" y="393"  text-anchor="end" font-size="13" fill="#27ae60">500 u</text>
+
+  <text x="232" y="874"  text-anchor="end" font-size="18" fill="#e74c3c" font-weight="bold">baseline</text>
+  <text x="232" y="891"  text-anchor="end" font-size="13" fill="#e74c3c">0 u</text>
+
+  <text x="232" y="1076" text-anchor="end" font-size="18" fill="#aac4e8">descender</text>
+  <text x="232" y="1093" text-anchor="end" font-size="13" fill="#aac4e8">−200 u</text>
+
+  <!-- ── ADVANCE WIDTH ANNOTATION (top) ── -->
+  <line x1="240" y1="50" x2="680" y2="50" stroke="#555" stroke-width="1.5"/>
+  <line x1="240" y1="43" x2="240" y2="57" stroke="#555" stroke-width="1.5"/>
+  <line x1="680" y1="43" x2="680" y2="57" stroke="#555" stroke-width="1.5"/>
+  <text x="460" y="43" text-anchor="middle" font-size="18" fill="#444">advance width  =  SVG width attribute</text>
+
+  <!-- ── SIDE BEARING LABELS (bottom) ── -->
+  <text x="267"  y="1112" text-anchor="middle" font-size="16" fill="#e8a020">LSB</text>
+  <text x="652"  y="1112" text-anchor="middle" font-size="16" fill="#e8a020">RSB</text>
+  <line x1="240" y1="1098" x2="295" y2="1098" stroke="#e8a020" stroke-width="1.2"/>
+  <line x1="625" y1="1098" x2="680" y2="1098" stroke="#e8a020" stroke-width="1.2"/>
+  <text x="460"  y="1145" text-anchor="middle" font-size="15" fill="#999">left/right side bearing — breathing room around the glyph</text>
+
+  <!-- ── RIGHT ZONE BRACKETS ── -->
+
+  <!-- ascenders bracket -->
+  <line x1="688" y1="80"   x2="702" y2="80"   stroke="#aac4e8" stroke-width="1.5"/>
+  <line x1="688" y1="380"  x2="702" y2="380"  stroke="#aac4e8" stroke-width="1.5"/>
+  <line x1="695" y1="80"   x2="695" y2="380"  stroke="#aac4e8" stroke-width="1.5"/>
+  <text x="708" y="220"    font-size="16" fill="#7a9ec0">ascenders</text>
+  <text x="708" y="240"    font-size="16" fill="#7a9ec0">b d f h k l t</text>
+
+  <!-- uppercase bracket -->
+  <line x1="688" y1="180"  x2="702" y2="180"  stroke="#3a7bd5" stroke-width="1.5"/>
+  <line x1="688" y1="880"  x2="702" y2="880"  stroke="#3a7bd5" stroke-width="1.5"/>
+  <line x1="695" y1="180"  x2="695" y2="880"  stroke="#3a7bd5" stroke-width="1.5"/>
+  <text x="708" y="518"    font-size="16" fill="#3a7bd5">uppercase</text>
+  <text x="708" y="538"    font-size="16" fill="#3a7bd5">A–Z  0–9</text>
+
+  <!-- lowercase body bracket -->
+  <line x1="760" y1="380"  x2="774" y2="380"  stroke="#27ae60" stroke-width="1.5"/>
+  <line x1="760" y1="880"  x2="774" y2="880"  stroke="#27ae60" stroke-width="1.5"/>
+  <line x1="767" y1="380"  x2="767" y2="880"  stroke="#27ae60" stroke-width="1.5"/>
+  <text x="780" y="618"    font-size="16" fill="#27ae60">lowercase</text>
+  <text x="780" y="638"    font-size="16" fill="#27ae60">body  a–z</text>
+  <text x="780" y="658"    font-size="16" fill="#27ae60">(your 'a'</text>
+  <text x="780" y="678"    font-size="16" fill="#27ae60">lives here)</text>
+
+  <!-- descenders bracket -->
+  <line x1="688" y1="880"  x2="702" y2="880"  stroke="#aac4e8" stroke-width="1.5"/>
+  <line x1="688" y1="1080" x2="702" y2="1080" stroke="#aac4e8" stroke-width="1.5"/>
+  <line x1="695" y1="880"  x2="695" y2="1080" stroke="#aac4e8" stroke-width="1.5"/>
+  <text x="708" y="988"    font-size="16" fill="#7a9ec0">descenders</text>
+  <text x="708" y="1008"   font-size="16" fill="#7a9ec0">g j p q y</text>
+
+  <!-- ── NOTE AT BOTTOM ── -->
+  <text x="460" y="1185" text-anchor="middle" font-size="15" fill="#888">
+    The canvas height is always 1000 u. Only the width varies per glyph (advance width).
+  </text>
+
+</svg>
